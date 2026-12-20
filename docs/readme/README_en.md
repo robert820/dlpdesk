@@ -39,7 +39,7 @@ Download the latest release from [GitHub Releases](https://github.com/robert820/
 
 | File | Size | VirusTotal |
 | --- | --- | --- |
-| [DLPDesk.exe](https://github.com/robert820/dlpdesk/releases/download/v1.0.0/DLPDesk.exe) | `12.17 MB` | [View Report](https://www.virustotal.com/gui/file/fbe4f3e63ebd2b1298f6afa18c3ab8907c914c713d7717b66208db3ccc5958ab) |
+| [DLPDesk-v1.0.0.exe](https://github.com/robert820/dlpdesk/releases/download/v1.0.0/DLPDesk-v1.0.0.exe) | `12.17 MB` | [View Report](https://www.virustotal.com/gui/file/fbe4f3e63ebd2b1298f6afa18c3ab8907c914c713d7717b66208db3ccc5958ab) |
 | `dlpdesk-extension-chromium.zip` | `31,501` B | — |
 | `dlpdesk-extension-firefox.zip` | `31,562` B | — |
 
@@ -47,18 +47,18 @@ Download the latest release from [GitHub Releases](https://github.com/robert820/
 <summary><strong>SHA-256 Checksums & Verification Command</strong></summary>
 
 ```text
-DLPDesk.exe: fbe4f3e63ebd2b1298f6afa18c3ab8907c914c713d7717b66208db3ccc5958ab
+DLPDesk-v1.0.0.exe: fbe4f3e63ebd2b1298f6afa18c3ab8907c914c713d7717b66208db3ccc5958ab
 dlpdesk-extension-chromium.zip: 3C2AA597621A147E6A248D7A10B7732D34A70267B66CCC1D7600E23CC31FDB84
 dlpdesk-extension-firefox.zip: 615F73E5E563A97C92C87FD5E11C9FB1D3D5885EB12E40CE8023B26E0644BCC4
 
-certutil -hashfile DLPDesk.exe SHA256
+certutil -hashfile DLPDesk-v1.0.0.exe SHA256
 ```
 
 </details>
 
 ## Quick Start & Extensions
 
-1. Double-click `DLPDesk.exe` (portable single executable for 32/64-bit Windows 7–11) and click "One-click Install" on first launch to fetch core tools.
+1. Double-click `DLPDesk-v1.0.0.exe` (portable single executable for 32/64-bit Windows 7–11) and click "One-click Install" on first launch to fetch core tools.
 2. Paste a video URL (share text and BV IDs supported), choose your format, and click "Download".
 3. (Optional) Extract and load the corresponding browser extension zip, then paste the pairing code from DLPDesk Settings (Edge verified on Windows 11; Firefox build verified statically).
 

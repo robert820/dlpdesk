@@ -39,7 +39,7 @@
 
 | 檔案 | 大小 | VirusTotal |
 | --- | --- | --- |
-| [DLPDesk.exe](https://github.com/robert820/dlpdesk/releases/download/v1.0.0/DLPDesk.exe) | `12.17 MB` | [查看報告](https://www.virustotal.com/gui/file/fbe4f3e63ebd2b1298f6afa18c3ab8907c914c713d7717b66208db3ccc5958ab) |
+| [DLPDesk-v1.0.0.exe](https://github.com/robert820/dlpdesk/releases/download/v1.0.0/DLPDesk-v1.0.0.exe) | `12.17 MB` | [查看報告](https://www.virustotal.com/gui/file/fbe4f3e63ebd2b1298f6afa18c3ab8907c914c713d7717b66208db3ccc5958ab) |
 | `dlpdesk-extension-chromium.zip` | `31,501` B | — |
 | `dlpdesk-extension-firefox.zip` | `31,562` B | — |
 
@@ -47,18 +47,18 @@
 <summary><strong>SHA-256 雜湊值與驗證指令</strong></summary>
 
 ```text
-DLPDesk.exe: fbe4f3e63ebd2b1298f6afa18c3ab8907c914c713d7717b66208db3ccc5958ab
+DLPDesk-v1.0.0.exe: fbe4f3e63ebd2b1298f6afa18c3ab8907c914c713d7717b66208db3ccc5958ab
 dlpdesk-extension-chromium.zip: 3C2AA597621A147E6A248D7A10B7732D34A70267B66CCC1D7600E23CC31FDB84
 dlpdesk-extension-firefox.zip: 615F73E5E563A97C92C87FD5E11C9FB1D3D5885EB12E40CE8023B26E0644BCC4
 
-certutil -hashfile DLPDesk.exe SHA256
+certutil -hashfile DLPDesk-v1.0.0.exe SHA256
 ```
 
 </details>
 
 ## 快速上手與擴充套件
 
-1. 雙擊 `DLPDesk.exe`（單檔免安裝，Windows 7–11 32/64 位元通用），首次使用點擊「一鍵安裝」下載核心元件。
+1. 雙擊 `DLPDesk-v1.0.0.exe`（單檔免安裝，Windows 7–11 32/64 位元通用），首次使用點擊「一鍵安裝」下載核心元件。
 2. 貼上影片連結（支援分享文案與純 BV 號）、選擇畫質或音訊格式，點擊「開始下載」。
 3. （選用）解壓縮對應瀏覽器擴充 zip 並載入擴充套件，從 DLPDesk「設定」頁複製並貼入配對碼（Edge 已於 Windows 11 實機驗證；Firefox 版僅完成靜態相容性檢查）。
 
