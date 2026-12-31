@@ -35,30 +35,39 @@ Portable single-file Windows desktop video & audio downloader (powered by local 
 
 ## Download & Verification
 
-Download the latest release from [GitHub Releases](https://github.com/robert820/dlpdesk/releases/latest) (Updated: `2026-12-15`, Version: `v1.0.0`).
+Download the latest release from [GitHub Releases](https://github.com/robert820/dlpdesk/releases/latest) (Updated: `2026-12-31`, Version: `v1.0.1`).
 
 | File | Size | VirusTotal |
 | --- | --- | --- |
-| [DLPDesk-v1.0.0.exe](https://github.com/robert820/dlpdesk/releases/download/v1.0.0/DLPDesk-v1.0.0.exe) | `12.17 MB` | [View Report](https://www.virustotal.com/gui/file/fbe4f3e63ebd2b1298f6afa18c3ab8907c914c713d7717b66208db3ccc5958ab) |
-| `dlpdesk-extension-chromium.zip` | `31,501` B | — |
-| `dlpdesk-extension-firefox.zip` | `31,562` B | — |
+| [DLPDesk-v1.0.1.exe](https://github.com/robert820/dlpdesk/releases/download/v1.0.1/DLPDesk-v1.0.1.exe) | `12.51 MB` (13,120,000 bytes) | [View Report](https://www.virustotal.com/gui/file/d1e33220ccfc98c36887bf43af625934ab5d949ccbb06bca75673db5846135c7) (1/69) |
+| `dlpdesk-extension-chromium.zip` | `31,655` B | — |
+| `dlpdesk-extension-firefox.zip` | `31,750` B | — |
 
 <details>
 <summary><strong>SHA-256 Checksums & Verification Command</strong></summary>
 
 ```text
-DLPDesk-v1.0.0.exe: fbe4f3e63ebd2b1298f6afa18c3ab8907c914c713d7717b66208db3ccc5958ab
-dlpdesk-extension-chromium.zip: 3C2AA597621A147E6A248D7A10B7732D34A70267B66CCC1D7600E23CC31FDB84
-dlpdesk-extension-firefox.zip: 615F73E5E563A97C92C87FD5E11C9FB1D3D5885EB12E40CE8023B26E0644BCC4
+DLPDesk-v1.0.1.exe: d1e33220ccfc98c36887bf43af625934ab5d949ccbb06bca75673db5846135c7
+dlpdesk-extension-chromium.zip: 9EF6E491FCE90ABB0FC615575392ADEC39D93B7CF0A49C7D6E615A9259FDBE60
+dlpdesk-extension-firefox.zip: 69CE9CECCE26FB1769493F2489EEC8BC944F535EBE2BB51B6A8172941740EE6C
 
-certutil -hashfile DLPDesk-v1.0.0.exe SHA256
+certutil -hashfile DLPDesk-v1.0.1.exe SHA256
 ```
 
 </details>
 
+## v1.0.1 Changelog (2026-12-31)
+
+- Completed the English and Simplified Chinese translations of the close confirmation dialog.
+- Improved the shutdown path, fixing a "has stopped working" error seen on exit in Windows 8.1 testing.
+- Fixed the title bar icon not appearing on some systems.
+- Added a segmented download path for Bilibili DASH (experimental; falls back to yt-dlp when unavailable or failing).
+- Browser extension: changed how button icons are built and updated the Firefox manifest.
+- Upgrading: "Check for updates" notifies you and opens the download page; replace the old file with the new one. Your settings are kept.
+
 ## Quick Start & Extensions
 
-1. Double-click `DLPDesk-v1.0.0.exe` (portable single executable for 32/64-bit Windows 7–11) and click "One-click Install" on first launch to fetch core tools.
+1. Double-click `DLPDesk-v1.0.1.exe` (portable single executable for 32/64-bit Windows 7–11) and click "One-click Install" on first launch to fetch core tools.
 2. Paste a video URL (share text and BV IDs supported), choose your format, and click "Download".
 3. (Optional) Extract and load the corresponding browser extension zip, then paste the pairing code from DLPDesk Settings (Edge verified on Windows 11; Firefox build verified statically).
 

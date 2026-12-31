@@ -35,30 +35,39 @@
 
 ## 下载与校验
 
-请前往 [GitHub Releases](https://github.com/robert820/dlpdesk/releases/latest) 下载最新版本（更新日期：`2026-12-15`，版本：`v1.0.0`）。
+请前往 [GitHub Releases](https://github.com/robert820/dlpdesk/releases/latest) 下载最新版本（更新日期：`2026-12-31`，版本：`v1.0.1`）。
 
 | 文件 | 大小 | VirusTotal |
 | --- | --- | --- |
-| [DLPDesk-v1.0.0.exe](https://github.com/robert820/dlpdesk/releases/download/v1.0.0/DLPDesk-v1.0.0.exe) | `12.17 MB` | [查看报告](https://www.virustotal.com/gui/file/fbe4f3e63ebd2b1298f6afa18c3ab8907c914c713d7717b66208db3ccc5958ab) |
-| `dlpdesk-extension-chromium.zip` | `31,501` B | — |
-| `dlpdesk-extension-firefox.zip` | `31,562` B | — |
+| [DLPDesk-v1.0.1.exe](https://github.com/robert820/dlpdesk/releases/download/v1.0.1/DLPDesk-v1.0.1.exe) | `12.51 MB` (13,120,000 bytes) | [查看报告](https://www.virustotal.com/gui/file/d1e33220ccfc98c36887bf43af625934ab5d949ccbb06bca75673db5846135c7)（1/69） |
+| `dlpdesk-extension-chromium.zip` | `31,655` B | — |
+| `dlpdesk-extension-firefox.zip` | `31,750` B | — |
 
 <details>
 <summary><strong>SHA-256 哈希值与校验命令</strong></summary>
 
 ```text
-DLPDesk-v1.0.0.exe: fbe4f3e63ebd2b1298f6afa18c3ab8907c914c713d7717b66208db3ccc5958ab
-dlpdesk-extension-chromium.zip: 3C2AA597621A147E6A248D7A10B7732D34A70267B66CCC1D7600E23CC31FDB84
-dlpdesk-extension-firefox.zip: 615F73E5E563A97C92C87FD5E11C9FB1D3D5885EB12E40CE8023B26E0644BCC4
+DLPDesk-v1.0.1.exe: d1e33220ccfc98c36887bf43af625934ab5d949ccbb06bca75673db5846135c7
+dlpdesk-extension-chromium.zip: 9EF6E491FCE90ABB0FC615575392ADEC39D93B7CF0A49C7D6E615A9259FDBE60
+dlpdesk-extension-firefox.zip: 69CE9CECCE26FB1769493F2489EEC8BC944F535EBE2BB51B6A8172941740EE6C
 
-certutil -hashfile DLPDesk-v1.0.0.exe SHA256
+certutil -hashfile DLPDesk-v1.0.1.exe SHA256
 ```
 
 </details>
 
+## v1.0.1 更新记录（2026-12-31）
+
+- 补齐英文与简体中文界面的关闭确认窗口翻译。
+- 改进程序退出流程，修复测试中 Windows 8.1 退出时出现“已停止工作”的问题。
+- 修复标题栏小图标在部分系统不显示的问题。
+- 新增 Bilibili DASH 分段下载路径（实验性，条件不符或失败时自动退回 yt-dlp）。
+- 浏览器扩展：调整按钮图标生成方式与 Firefox manifest 设置。
+- 升级方式：程序内“检查更新”会提示新版本并打开下载页，下载后用新文件替换旧文件即可，原有设置会保留。
+
 ## 快速上手与扩展
 
-1. 双击 `DLPDesk-v1.0.0.exe`（单文件免安装，Windows 7–11 32/64 位通用），首次使用点击“一键安装”下载核心组件。
+1. 双击 `DLPDesk-v1.0.1.exe`（单文件免安装，Windows 7–11 32/64 位通用），首次使用点击“一键安装”下载核心组件。
 2. 粘贴视频链接（支持分享文案与纯 BV 号）、选择画质或音频格式，点击“开始下载”。
 3. （可选）解压对应浏览器扩展 zip 并加载扩展，从 DLPDesk“设置”页复制并填入配对码（Edge 已在 Windows 11 实机验证；Firefox 版仅完成静态兼容性检查）。
 
